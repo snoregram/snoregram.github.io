@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Snoregram: the sound of your night, as a spectrogram</title>
+<meta name="description" content="Snoregram records the sound of your night on your iPhone and shows how much you snored, how loud, and when. No account, no ads, and nothing is uploaded.">
+<link rel="canonical" href="https://snoregram.github.io/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Snoregram">
+<meta property="og:title" content="Snoregram">
+<meta property="og:description" content="Snoregram records the sound of your night on your iPhone and shows how much you snored, how loud, and when. No account, no ads, and nothing is uploaded.">
+<meta property="og:url" content="https://snoregram.github.io/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://snoregram.github.io/assets/icon-512.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="Snoregram app icon">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Snoregram">
+<meta name="twitter:description" content="The sound of your night on your iPhone, drawn as a spectrogram. No account, no ads, nothing uploaded.">
+<meta name="twitter:image" content="https://snoregram.github.io/assets/icon-512.png">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Snoregram",
+  "description": "Snoregram records the sound of your night on your iPhone and shows how much you snored, how loud, and when.",
+  "operatingSystem": "iOS",
+  "url": "https://snoregram.github.io/",
+  "image": "https://snoregram.github.io/assets/icon-512.png"
+}
+</script>
+</head>
+<body>
+<main class="wrap">
+  <section class="hero">
+    <img src="/assets/icon-512.png" width="112" height="112" alt="Snoregram app icon">
+    <h1>Snoregram</h1>
+  </section>
+
+  <section class="card">
+    <p class="lead">Snoregram records the sound of your night on your iPhone and shows what was in it: how much you snored, how loud, and when. The whole night is drawn as a spectrogram you can scroll through and listen to from any point. No account, no ads, and nothing is uploaded.</p>
+    <p class="muted">Snoregram is not a medical device and is not a substitute for a doctor or a sleep study.</p>
+  </section>
+
+  <section class="card" id="support">
+    <h2>Support</h2>
+    <p class="muted">A question, a problem or an idea? Write here. Leave an email if you would like a reply.</p>
+    <form class="contact" id="contact" method="post" action="https://script.google.com/macros/s/AKfycbyHd8hbezXTpCHKgj5dipKZfhAqSnh6BpU_ePuBpRnAivzGVJU7WrgclCxkdq46ZoZp/exec" novalidate>
+      <label for="c-message">Message</label>
+      <textarea id="c-message" name="message" rows="5" maxlength="2000" required aria-describedby="c-state"></textarea>
+      <label for="c-email">Email for a reply <em>optional</em></label>
+      <input id="c-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120">
+      <label for="c-name">Name <em>optional</em></label>
+      <input id="c-name" name="name" type="text" autocomplete="name" maxlength="80">
+      <div class="trap" aria-hidden="true"><label for="c-website">Leave this empty</label><input id="c-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+      <button type="submit">Send</button>
+      <p class="state" id="c-state" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <footer>
+    <nav><a href="/privacy.html">Privacy Policy</a><a href="#support">Support</a></nav>
+    <p>This site uses no cookies and no trackers.</p>
+  </footer>
+</main>
+<script>
+(function () {
+  var f = document.getElementById('contact');
+  if (!f) return;
+  var state = f.querySelector('.state'), btn = f.querySelector('button'), msg = f.querySelector('textarea');
+  function set(s, t) { f.dataset.state = s; state.textContent = t; }
+  f.addEventListener('submit', async function (e) {
+    e.preventDefault();
+    var d = new FormData(f);
+    if (d.get('website')) { set('sent', 'Sent. Thank you.'); f.reset(); return; }
+    var text = String(d.get('message') || '').trim();
+    if (!text) { set('failed', 'The message is empty.'); msg.focus(); return; }
+    var email = String(d.get('email') || '').trim();
+    if (email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+      set('failed', 'That reply address does not look like an email. Fix it or leave it empty.');
+      f.querySelector('[name=email]').focus();
+      return;
+    }
+    d.set('message', '[Snoregram]\n' + text);
+    d.set('page', location.host + location.pathname);
+    btn.disabled = true;
+    set('sending', 'Sending.');
+    try {
+      await fetch(f.action, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(d).toString() });
+      f.reset();
+      set('sent', 'Sent. Thank you.');
+    } catch (err) {
+      set('failed', 'That did not go through. Try again in a minute.');
+    }
+    btn.disabled = false;
+  });
+})();
+</script>
+</body>
+</html>

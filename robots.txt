@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://snoregram.github.io/sitemap.xml
