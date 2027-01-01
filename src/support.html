@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="{{lang}}" data-lang="{{code}}" data-page="support/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{support_title}}</title>
+<meta name="description" content="{{support_description}}">
+<link rel="canonical" href="{{url}}">
+{{alternates}}
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{name}}">
+<meta property="og:title" content="{{support_title}}">
+<meta property="og:description" content="{{support_description}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:image" content="https://snoregram.github.io/assets/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://snoregram.github.io/assets/card.jpg">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?{{v}}">
+<script src="/assets/lang.js?{{v}}"></script>
+</head>
+<body class="page">
+<div class="strip" aria-hidden="true"></div>
+<main class="sheet">
+  <header class="top"><a href="{{base}}"><img src="/assets/apple-touch-icon.png" width="36" height="36" alt="">{{name}}</a></header>
+  <h1>{{support}}</h1>
+  <p class="muted">{{support_p}}</p>
+  <form class="contact" id="contact" method="post" action="https://script.google.com/macros/s/AKfycbyHd8hbezXTpCHKgj5dipKZfhAqSnh6BpU_ePuBpRnAivzGVJU7WrgclCxkdq46ZoZp/exec" novalidate
+    data-sending="{{f_sending}}" data-sent="{{f_sent}}" data-empty="{{f_empty}}" data-bad-email="{{f_bad_email}}" data-failed="{{f_failed}}">
+    <label for="c-message">{{f_message}}</label>
+    <textarea id="c-message" name="message" rows="6" maxlength="2000" required aria-describedby="c-state"></textarea>
+    <label for="c-email">{{f_email}} <em>{{f_optional}}</em></label>
+    <input id="c-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120">
+    <label for="c-name">{{f_name}} <em>{{f_optional}}</em></label>
+    <input id="c-name" name="name" type="text" autocomplete="name" maxlength="80">
+    <div class="trap" aria-hidden="true"><label for="c-website">Leave this empty</label><input id="c-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+    <button type="submit">{{f_send}}</button>
+    <p class="state" id="c-state" role="status" aria-live="polite"></p>
+  </form>
+  <footer>
+    <nav class="links"><a href="{{base}}">{{name}}</a><a href="/privacy.html">{{privacy}}</a></nav>
+    <nav class="langs" aria-label="Language">{{languages}}</nav>
+    <p>{{no_trackers}}</p>
+  </footer>
+</main>
+<script src="/assets/contact.js?{{v}}"></script>
+</body>
+</html>

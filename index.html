@@ -1,106 +1,175 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-lang="en" data-page="">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Snoregram: the sound of your night, as a spectrogram</title>
-<meta name="description" content="Snoregram records the sound of your night on your iPhone and shows how much you snored, how loud, and when. No account, no ads, and nothing is uploaded.">
+<title>Snoregram: see and hear how you snore</title>
+<meta name="description" content="Snoregram records the sound of your night on your iPhone and shows how much you snored, how loud, and when. Free. No account, no ads, and nothing is uploaded.">
 <link rel="canonical" href="https://snoregram.github.io/">
+<link rel="alternate" hreflang="en" href="https://snoregram.github.io/">
+<link rel="alternate" hreflang="de" href="https://snoregram.github.io/de/">
+<link rel="alternate" hreflang="es" href="https://snoregram.github.io/es/">
+<link rel="alternate" hreflang="es-419" href="https://snoregram.github.io/es-419/">
+<link rel="alternate" hreflang="fr" href="https://snoregram.github.io/fr/">
+<link rel="alternate" hreflang="it" href="https://snoregram.github.io/it/">
+<link rel="alternate" hreflang="ja" href="https://snoregram.github.io/ja/">
+<link rel="alternate" hreflang="ko" href="https://snoregram.github.io/ko/">
+<link rel="alternate" hreflang="pl" href="https://snoregram.github.io/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://snoregram.github.io/pt-br/">
+<link rel="alternate" hreflang="ru" href="https://snoregram.github.io/ru/">
+<link rel="alternate" hreflang="tr" href="https://snoregram.github.io/tr/">
+<link rel="alternate" hreflang="zh-Hans" href="https://snoregram.github.io/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://snoregram.github.io/zh-hant/">
+<link rel="alternate" hreflang="x-default" href="https://snoregram.github.io/">
 <meta name="theme-color" content="#000000">
+<meta name="apple-itunes-app" content="app-id=6852673043">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Snoregram">
-<meta property="og:title" content="Snoregram">
-<meta property="og:description" content="Snoregram records the sound of your night on your iPhone and shows how much you snored, how loud, and when. No account, no ads, and nothing is uploaded.">
+<meta property="og:title" content="See your night. Then hear it.">
+<meta property="og:description" content="The sound of your night on your iPhone, drawn as a spectrogram. Free. No account, no ads, nothing uploaded.">
 <meta property="og:url" content="https://snoregram.github.io/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://snoregram.github.io/assets/icon-512.png">
-<meta property="og:image:width" content="512">
-<meta property="og:image:height" content="512">
-<meta property="og:image:alt" content="Snoregram app icon">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Snoregram">
-<meta name="twitter:description" content="The sound of your night on your iPhone, drawn as a spectrogram. No account, no ads, nothing uploaded.">
-<meta name="twitter:image" content="https://snoregram.github.io/assets/icon-512.png">
+<meta property="og:image" content="https://snoregram.github.io/assets/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Snoregram: a night of snoring drawn as a spectrogram">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="See your night. Then hear it.">
+<meta name="twitter:description" content="The sound of your night on your iPhone, drawn as a spectrogram. Free. No account, no ads, nothing uploaded.">
+<meta name="twitter:image" content="https://snoregram.github.io/assets/card.jpg">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?e37f597c">
+<script>if (location.hash === '#support') location.replace('/support/');</script>
+<script src="/assets/lang.js?e37f597c"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Snoregram",
-  "description": "Snoregram records the sound of your night on your iPhone and shows how much you snored, how loud, and when.",
-  "operatingSystem": "iOS",
+  "description": "Snoregram records the sound of your night on your iPhone and shows how much you snored, how loud, and when. Free. No account, no ads, and nothing is uploaded.",
+  "inLanguage": "en",
+  "operatingSystem": "iOS 18.0 or later",
+  "applicationCategory": "HealthApplication",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "url": "https://snoregram.github.io/",
-  "image": "https://snoregram.github.io/assets/icon-512.png"
+  "image": "https://snoregram.github.io/assets/icon-512.png",
+  "installUrl": "https://apps.apple.com/app/id6852673043"
 }
 </script>
 </head>
-<body>
-<main class="wrap">
-  <section class="hero">
-    <img src="/assets/icon-512.png" width="112" height="112" alt="Snoregram app icon">
-    <h1>Snoregram</h1>
-  </section>
+<body class="night">
+<div class="tape" id="tape" aria-hidden="true"><div id="gap"></div></div>
+<div class="head" id="head" aria-hidden="true"><span id="clock"></span></div>
 
-  <section class="card">
-    <p class="lead">Snoregram records the sound of your night on your iPhone and shows what was in it: how much you snored, how loud, and when. The whole night is drawn as a spectrogram you can scroll through and listen to from any point. No account, no ads, and nothing is uploaded.</p>
-    <p class="muted">Snoregram is not a medical device and is not a substitute for a doctor or a sleep study.</p>
-  </section>
+<main>
+<section class="ch hero" id="hero" data-t="01:12:40">
+  <div class="col">
+    <p class="brand"><img src="/assets/apple-touch-icon.png" width="44" height="44" alt=""><span>Snoregram</span></p>
+    <h1>See your night. Then hear it.</h1>
+    <p class="lead">Leave your iPhone by the bed. In the morning, see the whole night as a picture of its sound and listen from any point.</p>
+    <p class="get"><a class="badge" href="https://apps.apple.com/app/id6852673043?pt=129521315&amp;ct=site-en-top"><img src="/assets/badge/en-us.svg" alt="Download on the App Store"></a></p>
+    <p class="free">Free. No account, no ads, no purchases.</p>
+  </div>
+  <p class="hint">Scroll. This page is one night.</p>
+</section>
 
-  <section class="card" id="support">
-    <h2>Support</h2>
-    <p class="muted">A question, a problem or an idea? Write here. Leave an email if you would like a reply.</p>
-    <form class="contact" id="contact" method="post" action="https://script.google.com/macros/s/AKfycbyHd8hbezXTpCHKgj5dipKZfhAqSnh6BpU_ePuBpRnAivzGVJU7WrgclCxkdq46ZoZp/exec" novalidate>
-      <label for="c-message">Message</label>
-      <textarea id="c-message" name="message" rows="5" maxlength="2000" required aria-describedby="c-state"></textarea>
-      <label for="c-email">Email for a reply <em>optional</em></label>
-      <input id="c-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120">
-      <label for="c-name">Name <em>optional</em></label>
-      <input id="c-name" name="name" type="text" autocomplete="name" maxlength="80">
-      <div class="trap" aria-hidden="true"><label for="c-website">Leave this empty</label><input id="c-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
-      <button type="submit">Send</button>
-      <p class="state" id="c-state" role="status" aria-live="polite"></p>
-    </form>
-  </section>
+<section class="ch" id="picture" style="--span:42" data-t="02:46:30">
+  <div class="col">
+    <p class="at"><time data-clock="02:46:30">02:46</time></p>
+    <h2>The night as a picture</h2>
+    <p>The whole night is drawn as a spectrogram. Silence is black, and the louder the sound, the brighter it gets. Drag a finger along the tape and play the sound from any point.</p>
+  </div>
+</section>
 
-  <footer>
-    <nav><a href="/privacy.html">Privacy Policy</a><a href="#support">Support</a></nav>
-    <p>This site uses no cookies and no trackers.</p>
-  </footer>
+<section class="ch" id="numbers" style="--span:46" data-t="03:55:00">
+  <div class="marks" aria-hidden="true">
+    <span class="db c0" style="--at:6">46 dB</span>
+    <span class="db c1" style="--at:18">57 dB</span>
+    <span class="db c2" style="--at:34">67 dB</span>
+  </div>
+  <div class="col">
+    <p class="at"><time data-clock="03:55:00">03:55</time></p>
+    <h2>How much, how loud, when</h2>
+    <dl class="facts">
+      <div><dt>Snoring</dt><dd>Sounds in the rhythm of breathing at about 40 dB and louder. You get the total time, the share of sleep, and every episode.</dd></div>
+      <div><dt>Loudness</dt><dd>Approximate dB, sorted into three classes.
+        <ul class="classes">
+          <li class="c0"><i></i><b>soft</b> <span>40–50 dB</span></li>
+          <li class="c1"><i></i><b>loud</b> <span>50–60 dB</span></li>
+          <li class="c2"><i></i><b>very loud</b> <span>over 60 dB</span></li>
+        </ul></dd></div>
+      <div><dt>Quiet breathing</dt><dd>Breathing you can hear below 40 dB, counted separately.</dd></div>
+      <div><dt>Breathing rhythm</dt><dd>Breaths per minute, estimated from the sound.</dd></div>
+      <div><dt>Sleep by sound</dt><dd>An estimate of when you fell asleep and woke up, based on steady breathing.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="ch" id="pause" style="--span:50" data-t="04:40:00">
+  <div class="marks" aria-hidden="true">
+    <span class="still" style="--at:15.2;--len:23.4"><b data-seconds="23">23 s</b></span>
+  </div>
+  <div class="col">
+    <p class="at cold"><time data-clock="04:40:00">04:40</time></p>
+    <h2>Where breathing went quiet</h2>
+    <p>Snoregram marks the places where steady breathing fades to silence for 10 seconds or longer and then comes back. It shows how many there were, how many per hour, and the longest ones, and you can listen to each.</p>
+    <p class="note">This describes the sound and nothing more: a phone by the bed cannot tell a pause from a breath too quiet to hear. If there are many, play the recordings to your doctor.</p>
+  </div>
+</section>
+
+<section class="ch" id="room" style="--span:40" data-t="05:52:00">
+  <div class="col">
+    <p class="at"><time data-clock="05:52:00">05:52</time></p>
+    <h2>Only what the microphone heard</h2>
+    <p>No scores, no goals, no advice. Snoregram hears the whole room: a partner, a pet, a fan, the street.</p>
+  </div>
+</section>
+
+<section class="ch" id="morning" style="--span:30" data-t="07:10:00">
+  <div class="col">
+    <p class="at"><time data-clock="07:10:00">07:10</time></p>
+    <h2>Every night, by the clock</h2>
+    <p>The journal keeps totals across all your nights and draws every night as a row on a clock scale, with snoring episodes colored by loudness. Mark a night “alcohol” or “on my back” and compare the share of snoring with and without the tag.</p>
+  </div>
+</section>
+
+<section class="shots" aria-label="Snoregram">
+  <div class="row">
+    <figure><img src="/assets/shots/en/home-map.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>Snoring episodes colored by loudness</figcaption></figure>
+    <figure><img src="/assets/shots/en/night-spectrogram.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>The whole night as one strip of sound</figcaption></figure>
+    <figure><img src="/assets/shots/en/night-numbers.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>Snoring time, share of sleep, approximate dB</figcaption></figure>
+    <figure><img src="/assets/shots/en/pauses.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>Counted from sound. Not a medical test.</figcaption></figure>
+    <figure><img src="/assets/shots/en/home-tags.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>Tag nights. Compare the share of snoring.</figcaption></figure>
+  </div>
+</section>
+
+<section class="plain" id="private">
+  <div class="col">
+    <h2>Nothing is uploaded</h2>
+    <p>No account, no ads, no purchases. Snoregram does not connect to the internet: the sound is analyzed on your iPhone. Audio is kept for 30 nights unless you choose otherwise. The audio files are yours, and you can open them in the Files app.</p>
+  </div>
+</section>
+
+<section class="ch last" id="tonight" data-t="23:41:00">
+  <div class="col">
+    <p class="at"><time data-clock="23:41:00">23:41</time></p>
+    <h2>Start, lock the screen, sleep</h2>
+    <p>A Live Activity shows the timer. Or let the recording start by itself: with two automations in the Shortcuts app, it starts when your Sleep Focus turns on and stops when it turns off.</p>
+    <p class="get"><a class="badge" href="https://apps.apple.com/app/id6852673043?pt=129521315&amp;ct=site-en-end"><img src="/assets/badge/en-us.svg" alt="Download on the App Store"></a></p>
+    <p class="free">Free. For iPhone with iOS 18 or later.</p>
+    <p class="note">Snoregram is not a medical device and is not a substitute for a doctor or a sleep study. Everything it shows is worked out from sound alone and can be wrong.</p>
+  </div>
+</section>
 </main>
-<script>
-(function () {
-  var f = document.getElementById('contact');
-  if (!f) return;
-  var state = f.querySelector('.state'), btn = f.querySelector('button'), msg = f.querySelector('textarea');
-  function set(s, t) { f.dataset.state = s; state.textContent = t; }
-  f.addEventListener('submit', async function (e) {
-    e.preventDefault();
-    var d = new FormData(f);
-    if (d.get('website')) { set('sent', 'Sent. Thank you.'); f.reset(); return; }
-    var text = String(d.get('message') || '').trim();
-    if (!text) { set('failed', 'The message is empty.'); msg.focus(); return; }
-    var email = String(d.get('email') || '').trim();
-    if (email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
-      set('failed', 'That reply address does not look like an email. Fix it or leave it empty.');
-      f.querySelector('[name=email]').focus();
-      return;
-    }
-    d.set('message', '[Snoregram]\n' + text);
-    d.set('page', location.host + location.pathname);
-    btn.disabled = true;
-    set('sending', 'Sending.');
-    try {
-      await fetch(f.action, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(d).toString() });
-      f.reset();
-      set('sent', 'Sent. Thank you.');
-    } catch (err) {
-      set('failed', 'That did not go through. Try again in a minute.');
-    }
-    btn.disabled = false;
-  });
-})();
-</script>
+
+<footer>
+  <div class="col">
+    <nav class="links"><a href="/privacy.html">Privacy Policy</a><a href="/support/">Support</a></nav>
+    <nav class="langs" aria-label="Language"><a href="/" lang="en" hreflang="en" data-lang="en" aria-current="page">English</a><a href="/de/" lang="de" hreflang="de" data-lang="de">Deutsch</a><a href="/es/" lang="es" hreflang="es" data-lang="es">Español (España)</a><a href="/es-419/" lang="es-419" hreflang="es-419" data-lang="es-419">Español (Latinoamérica)</a><a href="/fr/" lang="fr" hreflang="fr" data-lang="fr">Français</a><a href="/it/" lang="it" hreflang="it" data-lang="it">Italiano</a><a href="/ja/" lang="ja" hreflang="ja" data-lang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko" data-lang="ko">한국어</a><a href="/pl/" lang="pl" hreflang="pl" data-lang="pl">Polski</a><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR" data-lang="pt-br">Português (Brasil)</a><a href="/ru/" lang="ru" hreflang="ru" data-lang="ru">Русский</a><a href="/tr/" lang="tr" hreflang="tr" data-lang="tr">Türkçe</a><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-hans">简体中文</a><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-hant">繁體中文</a></nav>
+    <p>This site uses no cookies and no trackers.</p>
+  </div>
+</footer>
+<script src="/assets/tape.js?e37f597c"></script>
 </body>
 </html>

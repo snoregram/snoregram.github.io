@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="{{lang}}" data-lang="{{code}}" data-page="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{url}}">
+{{alternates}}
+<meta name="theme-color" content="#000000">
+<meta name="apple-itunes-app" content="app-id=6852673043">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{name}}">
+<meta property="og:title" content="{{hero_h}}">
+<meta property="og:description" content="{{card}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:locale" content="{{og_locale}}">
+<meta property="og:image" content="https://snoregram.github.io/assets/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Snoregram: a night of snoring drawn as a spectrogram">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{hero_h}}">
+<meta name="twitter:description" content="{{card}}">
+<meta name="twitter:image" content="https://snoregram.github.io/assets/card.jpg">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?{{v}}">
+<script>if (location.hash === '#support') location.replace('{{base}}support/');</script>
+<script src="/assets/lang.js?{{v}}"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "{{name}}",
+  "description": "{{description}}",
+  "inLanguage": "{{lang}}",
+  "operatingSystem": "iOS 18.0 or later",
+  "applicationCategory": "HealthApplication",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "url": "{{url}}",
+  "image": "https://snoregram.github.io/assets/icon-512.png",
+  "installUrl": "https://apps.apple.com/app/id6852673043"
+}
+</script>
+</head>
+<body class="night">
+<div class="tape" id="tape" aria-hidden="true"><div id="gap"></div></div>
+<div class="head" id="head" aria-hidden="true"><span id="clock"></span></div>
+
+<main>
+<section class="ch hero" id="hero" data-t="01:12:40">
+  <div class="col">
+    <p class="brand"><img src="/assets/apple-touch-icon.png" width="44" height="44" alt=""><span>{{name}}</span></p>
+    <h1>{{hero_h}}</h1>
+    <p class="lead">{{hero_p}}</p>
+    <p class="get"><a class="badge" href="{{store}}top"><img src="/assets/badge/{{badge}}.svg" alt="{{badge_alt}}"></a></p>
+    <p class="free">{{hero_free}}</p>
+  </div>
+  <p class="hint">{{hint}}</p>
+</section>
+
+<section class="ch" id="picture" style="--span:42" data-t="02:46:30">
+  <div class="col">
+    <p class="at"><time data-clock="02:46:30">02:46</time></p>
+    <h2>{{picture_h}}</h2>
+    <p>{{picture_p}}</p>
+  </div>
+</section>
+
+<section class="ch" id="numbers" style="--span:46" data-t="03:55:00">
+  <div class="marks" aria-hidden="true">
+    <span class="db c0" style="--at:6">{{db46}}</span>
+    <span class="db c1" style="--at:18">{{db57}}</span>
+    <span class="db c2" style="--at:34">{{db67}}</span>
+  </div>
+  <div class="col">
+    <p class="at"><time data-clock="03:55:00">03:55</time></p>
+    <h2>{{numbers_h}}</h2>
+    <dl class="facts">
+      <div><dt>{{snoring_t}}</dt><dd>{{snoring_d}}</dd></div>
+      <div><dt>{{loudness_t}}</dt><dd>{{loudness_d}}
+        <ul class="classes">
+          <li class="c0"><i></i><b>{{class_soft}}</b> <span>{{range_soft}}</span></li>
+          <li class="c1"><i></i><b>{{class_loud}}</b> <span>{{range_loud}}</span></li>
+          <li class="c2"><i></i><b>{{class_very}}</b> <span>{{range_very}}</span></li>
+        </ul></dd></div>
+      <div><dt>{{quiet_t}}</dt><dd>{{quiet_d}}</dd></div>
+      <div><dt>{{rhythm_t}}</dt><dd>{{rhythm_d}}</dd></div>
+      <div><dt>{{sleep_t}}</dt><dd>{{sleep_d}}</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="ch" id="pause" style="--span:50" data-t="04:40:00">
+  <div class="marks" aria-hidden="true">
+    <span class="still" style="--at:15.2;--len:23.4"><b data-seconds="23">23 s</b></span>
+  </div>
+  <div class="col">
+    <p class="at cold"><time data-clock="04:40:00">04:40</time></p>
+    <h2>{{pause_h}}</h2>
+    <p>{{pause_p}}</p>
+    <p class="note">{{pause_note}}</p>
+  </div>
+</section>
+
+<section class="ch" id="room" style="--span:40" data-t="05:52:00">
+  <div class="col">
+    <p class="at"><time data-clock="05:52:00">05:52</time></p>
+    <h2>{{room_h}}</h2>
+    <p>{{room_p}}</p>
+  </div>
+</section>
+
+<section class="ch" id="morning" style="--span:30" data-t="07:10:00">
+  <div class="col">
+    <p class="at"><time data-clock="07:10:00">07:10</time></p>
+    <h2>{{morning_h}}</h2>
+    <p>{{morning_p}}</p>
+  </div>
+</section>
+
+<section class="shots" aria-label="{{name}}">
+  <div class="row">
+    <figure><img src="/assets/shots/{{shots}}/home-map.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>{{shot_map}}</figcaption></figure>
+    <figure><img src="/assets/shots/{{shots}}/night-spectrogram.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>{{shot_spectrogram}}</figcaption></figure>
+    <figure><img src="/assets/shots/{{shots}}/night-numbers.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>{{shot_numbers}}</figcaption></figure>
+    <figure><img src="/assets/shots/{{shots}}/pauses.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>{{shot_pauses}}</figcaption></figure>
+    <figure><img src="/assets/shots/{{shots}}/home-tags.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>{{shot_tags}}</figcaption></figure>
+  </div>
+</section>
+
+<section class="plain" id="private">
+  <div class="col">
+    <h2>{{private_h}}</h2>
+    <p>{{private_p}}</p>
+  </div>
+</section>
+
+<section class="ch last" id="tonight" data-t="23:41:00">
+  <div class="col">
+    <p class="at"><time data-clock="23:41:00">23:41</time></p>
+    <h2>{{tonight_h}}</h2>
+    <p>{{tonight_p}}</p>
+    <p class="get"><a class="badge" href="{{store}}end"><img src="/assets/badge/{{badge}}.svg" alt="{{badge_alt}}"></a></p>
+    <p class="free">{{requires}}</p>
+    <p class="note">{{medical}}</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="col">
+    <nav class="links"><a href="/privacy.html">{{privacy}}</a><a href="{{base}}support/">{{support}}</a></nav>
+    <nav class="langs" aria-label="Language">{{languages}}</nav>
+    <p>{{no_trackers}}</p>
+  </div>
+</footer>
+<script src="/assets/tape.js?{{v}}"></script>
+</body>
+</html>
