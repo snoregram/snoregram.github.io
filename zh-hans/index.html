@@ -39,9 +39,9 @@
 <meta name="twitter:image" content="https://snoregram.github.io/assets/card.jpg">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/site.css?e37f597c">
+<link rel="stylesheet" href="/assets/site.css?93284234">
 <script>if (location.hash === '#support') location.replace('/zh-hans/support/');</script>
-<script src="/assets/lang.js?e37f597c"></script>
+<script src="/assets/lang.js?93284234"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -59,37 +59,31 @@
 </script>
 </head>
 <body class="night">
-<div class="tape" id="tape" aria-hidden="true"><div id="gap"></div></div>
-<div class="head" id="head" aria-hidden="true"><span id="clock"></span></div>
+<div class="tape" aria-hidden="true"><canvas id="tape"></canvas></div>
+<div class="head" id="head" aria-hidden="true"><span id="clock"></span><span id="level" data-db="{n} 分贝"></span></div>
+<button class="mute" type="button" data-sound data-listen="聆听" data-stop="停止" aria-label="聆听" aria-pressed="false"><svg class="i-play" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M7 4.5v15l13-7.500z" fill="currentColor"/></svg><svg class="i-stop" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/></svg></button>
 
 <main>
-<section class="ch hero" id="hero" data-t="01:12:40">
+<section class="ch hero" id="hero" data-scene="snore" data-clock="01:12:40">
   <div class="col">
     <p class="brand"><img src="/assets/apple-touch-icon.png" width="44" height="44" alt=""><span>Snoregram</span></p>
     <h1>看见你的夜晚，再听见它</h1>
     <p class="lead">把 iPhone 放在床边。早上，整夜的声音会变成一张图，可从任意位置回放。</p>
-    <p class="get"><a class="badge" href="https://apps.apple.com/app/id6852673043?pt=129521315&amp;ct=site-zh-hans-top"><img src="/assets/badge/zh-cn.svg" alt="在 App Store 下载"></a></p>
+    <p class="get"><a class="badge" href="https://apps.apple.com/app/id6852673043?pt=129521315&amp;ct=site-zh-hans-top"><img src="/assets/badge/zh-cn.svg" alt="在 App Store 下载"></a><button class="listen" type="button" data-sound data-listen="聆听" data-stop="停止" aria-pressed="false"><svg class="i-play" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M7 4.5v15l13-7.500z" fill="currentColor"/></svg><svg class="i-stop" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/></svg><span>聆听</span></button></p>
     <p class="free">免费。无需账户，没有广告，没有内购。</p>
   </div>
-  <p class="hint">向下滚动。这个页面就是一夜。</p>
+  <p class="hint">真实的鼾声录音，正在实时播放。</p>
 </section>
 
-<section class="ch" id="picture" style="--span:42" data-t="02:46:30">
-  <div class="col">
-    <p class="at"><time data-clock="02:46:30">02:46</time></p>
+<section class="ch" id="picture">
+  <div class="col rise">
     <h2>整夜一张图</h2>
     <p>整夜的声音被绘制成声谱图。无声处为黑色，声音越响，颜色越亮。手指沿条带拖动，即可从任意位置播放声音。</p>
   </div>
 </section>
 
-<section class="ch" id="numbers" style="--span:46" data-t="03:55:00">
-  <div class="marks" aria-hidden="true">
-    <span class="db c0" style="--at:6">46 分贝</span>
-    <span class="db c1" style="--at:18">57 分贝</span>
-    <span class="db c2" style="--at:34">67 分贝</span>
-  </div>
-  <div class="col">
-    <p class="at"><time data-clock="03:55:00">03:55</time></p>
+<section class="ch" id="numbers">
+  <div class="col rise">
     <h2>打鼾多久、多响、在何时</h2>
     <dl class="facts">
       <div><dt>打鼾</dt><dd>与呼吸节奏一致、约 40 分贝及以上的声音。显示总时长、占睡眠时间的比例，以及每一个鼾声段。</dd></div>
@@ -106,29 +100,23 @@
   </div>
 </section>
 
-<section class="ch" id="pause" style="--span:50" data-t="04:40:00">
-  <div class="marks" aria-hidden="true">
-    <span class="still" style="--at:15.2;--len:23.4"><b data-seconds="23">23 s</b></span>
-  </div>
-  <div class="col">
-    <p class="at cold"><time data-clock="04:40:00">04:40</time></p>
+<section class="ch" id="pause" data-scene="apnoea" data-clock="04:40:00">
+  <div class="col rise">
     <h2>呼吸在哪里安静下来</h2>
     <p>Snoregram 会标出平稳的呼吸逐渐减弱、安静 10 秒或更久后又恢复的位置。显示共有几次、每小时几次、最长的是哪几次，每一处都可以回放。</p>
     <p class="note">这只是对声音的描述，仅此而已：放在床边的手机无法区分真正的停顿和轻到听不见的呼吸。如果停顿很多，请把录音放给医生听。</p>
   </div>
 </section>
 
-<section class="ch" id="room" style="--span:40" data-t="05:52:00">
-  <div class="col">
-    <p class="at"><time data-clock="05:52:00">05:52</time></p>
+<section class="ch" id="room">
+  <div class="col rise">
     <h2>只呈现麦克风听到的内容</h2>
     <p>不打分，不设目标，不给建议。Snoregram 会听到整个房间的声音：伴侣、宠物、风扇、街道。</p>
   </div>
 </section>
 
-<section class="ch" id="morning" style="--span:30" data-t="07:10:00">
-  <div class="col">
-    <p class="at"><time data-clock="07:10:00">07:10</time></p>
+<section class="ch" id="morning" data-scene="snore" data-clock="06:24:10">
+  <div class="col rise">
     <h2>每一晚，按时钟排列</h2>
     <p>日志汇总你所有的夜晚。每一晚是时钟刻度上的一行，鼾声段按响度着色。给某晚标上“饮酒”或“仰睡”，比较有无该标签时的打鼾占比。</p>
   </div>
@@ -136,24 +124,23 @@
 
 <section class="shots" aria-label="Snoregram">
   <div class="row">
-    <figure><img src="/assets/shots/zh-hans/home-map.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>鼾声段按响度着色</figcaption></figure>
-    <figure><img src="/assets/shots/zh-hans/night-spectrogram.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>整夜的声音汇成一条声谱</figcaption></figure>
-    <figure><img src="/assets/shots/zh-hans/night-numbers.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>打鼾时长、占睡眠比例、近似分贝</figcaption></figure>
-    <figure><img src="/assets/shots/zh-hans/pauses.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>根据声音统计，并非医学检查。</figcaption></figure>
-    <figure><img src="/assets/shots/zh-hans/home-tags.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>给夜晚加标签，比较打鼾占比。</figcaption></figure>
+    <figure class="rise"><img src="/assets/shots/zh-hans/home-map.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>鼾声段按响度着色</figcaption></figure>
+    <figure class="rise"><img src="/assets/shots/zh-hans/night-spectrogram.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>整夜的声音汇成一条声谱</figcaption></figure>
+    <figure class="rise"><img src="/assets/shots/zh-hans/night-numbers.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>打鼾时长、占睡眠比例、近似分贝</figcaption></figure>
+    <figure class="rise"><img src="/assets/shots/zh-hans/pauses.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>根据声音统计，并非医学检查。</figcaption></figure>
+    <figure class="rise"><img src="/assets/shots/zh-hans/home-tags.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>给夜晚加标签，比较打鼾占比。</figcaption></figure>
   </div>
 </section>
 
 <section class="plain" id="private">
-  <div class="col">
+  <div class="col rise">
     <h2>不上传任何内容</h2>
     <p>无需账户，没有广告，没有内购。Snoregram 不联网，声音在你的 iPhone 上分析。音频默认保留 30 晚，你也可以另行设置。音频文件归你所有，可以在“文件”App 中打开。</p>
   </div>
 </section>
 
-<section class="ch last" id="tonight" data-t="23:41:00">
-  <div class="col">
-    <p class="at"><time data-clock="23:41:00">23:41</time></p>
+<section class="ch last" id="tonight">
+  <div class="col rise">
     <h2>开始，锁屏，入睡</h2>
     <p>“实时活动”会显示计时。也可以让录音自动开始：在“快捷指令”App 中设置两个自动化后，“睡眠”专注模式打开时录音自动开始，关闭时自动停止。</p>
     <p class="get"><a class="badge" href="https://apps.apple.com/app/id6852673043?pt=129521315&amp;ct=site-zh-hans-end"><img src="/assets/badge/zh-cn.svg" alt="在 App Store 下载"></a></p>
@@ -164,12 +151,14 @@
 </main>
 
 <footer>
-  <div class="col">
+  <div class="col rise">
     <nav class="links"><a href="/privacy.html">隐私政策</a><a href="/zh-hans/support/">支持</a></nav>
     <nav class="langs" aria-label="Language"><a href="/" lang="en" hreflang="en" data-lang="en">English</a><a href="/de/" lang="de" hreflang="de" data-lang="de">Deutsch</a><a href="/es/" lang="es" hreflang="es" data-lang="es">Español (España)</a><a href="/es-419/" lang="es-419" hreflang="es-419" data-lang="es-419">Español (Latinoamérica)</a><a href="/fr/" lang="fr" hreflang="fr" data-lang="fr">Français</a><a href="/it/" lang="it" hreflang="it" data-lang="it">Italiano</a><a href="/ja/" lang="ja" hreflang="ja" data-lang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko" data-lang="ko">한국어</a><a href="/pl/" lang="pl" hreflang="pl" data-lang="pl">Polski</a><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR" data-lang="pt-br">Português (Brasil)</a><a href="/ru/" lang="ru" hreflang="ru" data-lang="ru">Русский</a><a href="/tr/" lang="tr" hreflang="tr" data-lang="tr">Türkçe</a><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-hans" aria-current="page">简体中文</a><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-hant">繁體中文</a></nav>
     <p>本网站不使用 Cookie，也不使用跟踪器。</p>
+    <p class="credits">♪ <a href="https://commons.wikimedia.org/wiki/File:Joseph_Sardin_-_Ronflements.oga">Joseph Sardin</a>, CC0 · <a href="https://commons.wikimedia.org/wiki/File:Snoring_under_severe_sleep_apnoea_-_1741-7015-9-17.oga">Ziegler et al., BMC Medicine 2011</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, mono</p>
   </div>
 </footer>
-<script src="/assets/tape.js?e37f597c"></script>
+<script src="/assets/scenes.js?93284234"></script>
+<script src="/assets/tape.js?93284234"></script>
 </body>
 </html>

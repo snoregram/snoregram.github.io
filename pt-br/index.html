@@ -39,9 +39,9 @@
 <meta name="twitter:image" content="https://snoregram.github.io/assets/card.jpg">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/site.css?e37f597c">
+<link rel="stylesheet" href="/assets/site.css?93284234">
 <script>if (location.hash === '#support') location.replace('/pt-br/support/');</script>
-<script src="/assets/lang.js?e37f597c"></script>
+<script src="/assets/lang.js?93284234"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -59,37 +59,31 @@
 </script>
 </head>
 <body class="night">
-<div class="tape" id="tape" aria-hidden="true"><div id="gap"></div></div>
-<div class="head" id="head" aria-hidden="true"><span id="clock"></span></div>
+<div class="tape" aria-hidden="true"><canvas id="tape"></canvas></div>
+<div class="head" id="head" aria-hidden="true"><span id="clock"></span><span id="level" data-db="{n} dB"></span></div>
+<button class="mute" type="button" data-sound data-listen="Ouvir" data-stop="Parar" aria-label="Ouvir" aria-pressed="false"><svg class="i-play" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M7 4.5v15l13-7.500z" fill="currentColor"/></svg><svg class="i-stop" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/></svg></button>
 
 <main>
-<section class="ch hero" id="hero" data-t="01:12:40">
+<section class="ch hero" id="hero" data-scene="snore" data-clock="01:12:40">
   <div class="col">
     <p class="brand"><img src="/assets/apple-touch-icon.png" width="44" height="44" alt=""><span>Snoregram</span></p>
     <h1>Veja sua noite. Depois, ouça.</h1>
     <p class="lead">Deixe o iPhone ao lado da cama. De manhã, veja a noite inteira como uma imagem do som e ouça de qualquer ponto.</p>
-    <p class="get"><a class="badge" href="https://apps.apple.com/app/id6852673043?pt=129521315&amp;ct=site-pt-br-top"><img src="/assets/badge/pt-br.svg" alt="Baixar na App Store"></a></p>
+    <p class="get"><a class="badge" href="https://apps.apple.com/app/id6852673043?pt=129521315&amp;ct=site-pt-br-top"><img src="/assets/badge/pt-br.svg" alt="Baixar na App Store"></a><button class="listen" type="button" data-sound data-listen="Ouvir" data-stop="Parar" aria-pressed="false"><svg class="i-play" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M7 4.5v15l13-7.500z" fill="currentColor"/></svg><svg class="i-stop" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/></svg><span>Ouvir</span></button></p>
     <p class="free">Grátis. Sem conta, sem anúncios, sem compras.</p>
   </div>
-  <p class="hint">Role a tela. Esta página é uma noite.</p>
+  <p class="hint">Uma gravação real de ronco, reproduzida em tempo real.</p>
 </section>
 
-<section class="ch" id="picture" style="--span:42" data-t="02:46:30">
-  <div class="col">
-    <p class="at"><time data-clock="02:46:30">02:46</time></p>
+<section class="ch" id="picture">
+  <div class="col rise">
     <h2>A noite em uma imagem</h2>
     <p>A noite inteira aparece como um espectrograma. O silêncio é preto, e quanto mais alto o som, mais claro ele fica. Deslize o dedo pela fita e ouça o som a partir de qualquer ponto.</p>
   </div>
 </section>
 
-<section class="ch" id="numbers" style="--span:46" data-t="03:55:00">
-  <div class="marks" aria-hidden="true">
-    <span class="db c0" style="--at:6">46 dB</span>
-    <span class="db c1" style="--at:18">57 dB</span>
-    <span class="db c2" style="--at:34">67 dB</span>
-  </div>
-  <div class="col">
-    <p class="at"><time data-clock="03:55:00">03:55</time></p>
+<section class="ch" id="numbers">
+  <div class="col rise">
     <h2>Quanto, com que volume, quando</h2>
     <dl class="facts">
       <div><dt>Ronco</dt><dd>Sons no ritmo da respiração, a partir de cerca de 40 dB. Você vê o tempo total, a parcela do sono e cada episódio.</dd></div>
@@ -106,29 +100,23 @@
   </div>
 </section>
 
-<section class="ch" id="pause" style="--span:50" data-t="04:40:00">
-  <div class="marks" aria-hidden="true">
-    <span class="still" style="--at:15.2;--len:23.4"><b data-seconds="23">23 s</b></span>
-  </div>
-  <div class="col">
-    <p class="at cold"><time data-clock="04:40:00">04:40</time></p>
+<section class="ch" id="pause" data-scene="apnoea" data-clock="04:40:00">
+  <div class="col rise">
     <h2>Onde a respiração silenciou</h2>
     <p>O Snoregram marca os trechos em que a respiração regular some no silêncio por 10 segundos ou mais e depois volta. Ele mostra quantos foram, quantos por hora e os mais longos, e você pode ouvir cada um.</p>
     <p class="note">Isso descreve o som e nada além disso: um celular ao lado da cama não consegue distinguir uma pausa de uma respiração baixa demais para ser ouvida. Se forem muitas, mostre as gravações ao seu médico.</p>
   </div>
 </section>
 
-<section class="ch" id="room" style="--span:40" data-t="05:52:00">
-  <div class="col">
-    <p class="at"><time data-clock="05:52:00">05:52</time></p>
+<section class="ch" id="room">
+  <div class="col rise">
     <h2>Só o que o microfone ouviu</h2>
     <p>Sem notas, sem metas, sem conselhos. O Snoregram ouve o quarto inteiro: quem dorme ao seu lado, um animal de estimação, um ventilador, a rua.</p>
   </div>
 </section>
 
-<section class="ch" id="morning" style="--span:30" data-t="07:10:00">
-  <div class="col">
-    <p class="at"><time data-clock="07:10:00">07:10</time></p>
+<section class="ch" id="morning" data-scene="snore" data-clock="06:24:10">
+  <div class="col rise">
     <h2>Cada noite, no relógio</h2>
     <p>O diário guarda os totais de todas as suas noites e desenha cada noite como uma linha numa escala de horário, com os episódios de ronco coloridos pelo volume. Marque uma noite com “álcool” ou “de barriga para cima” e compare a parcela de ronco com e sem a etiqueta.</p>
   </div>
@@ -136,24 +124,23 @@
 
 <section class="shots" aria-label="Snoregram">
   <div class="row">
-    <figure><img src="/assets/shots/pt-br/home-map.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>Episódios de ronco coloridos pelo volume</figcaption></figure>
-    <figure><img src="/assets/shots/pt-br/night-spectrogram.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>A noite inteira em uma faixa de som</figcaption></figure>
-    <figure><img src="/assets/shots/pt-br/night-numbers.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>Tempo de ronco, parcela do sono, dB aproximados</figcaption></figure>
-    <figure><img src="/assets/shots/pt-br/pauses.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>Contado pelo som. Não é um exame médico.</figcaption></figure>
-    <figure><img src="/assets/shots/pt-br/home-tags.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>Marque as noites e compare a parcela de ronco</figcaption></figure>
+    <figure class="rise"><img src="/assets/shots/pt-br/home-map.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>Episódios de ronco coloridos pelo volume</figcaption></figure>
+    <figure class="rise"><img src="/assets/shots/pt-br/night-spectrogram.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>A noite inteira em uma faixa de som</figcaption></figure>
+    <figure class="rise"><img src="/assets/shots/pt-br/night-numbers.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>Tempo de ronco, parcela do sono, dB aproximados</figcaption></figure>
+    <figure class="rise"><img src="/assets/shots/pt-br/pauses.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>Contado pelo som. Não é um exame médico.</figcaption></figure>
+    <figure class="rise"><img src="/assets/shots/pt-br/home-tags.webp" width="600" height="1304" loading="lazy" alt=""><figcaption>Marque as noites e compare a parcela de ronco</figcaption></figure>
   </div>
 </section>
 
 <section class="plain" id="private">
-  <div class="col">
+  <div class="col rise">
     <h2>Nada é enviado</h2>
     <p>Sem conta, sem anúncios, sem compras. O Snoregram não se conecta à internet: o som é analisado no seu iPhone. O áudio fica guardado por 30 noites, a menos que você escolha outro prazo. Os arquivos de áudio são seus, e você pode abri-los no app Arquivos.</p>
   </div>
 </section>
 
-<section class="ch last" id="tonight" data-t="23:41:00">
-  <div class="col">
-    <p class="at"><time data-clock="23:41:00">23:41</time></p>
+<section class="ch last" id="tonight">
+  <div class="col rise">
     <h2>Grave, bloqueie a tela, durma</h2>
     <p>Uma Atividade ao Vivo mostra o cronômetro. Ou deixe a gravação começar sozinha: com duas automações no app Atalhos, ela começa quando o Foco Sono é ativado e para quando ele é desativado.</p>
     <p class="get"><a class="badge" href="https://apps.apple.com/app/id6852673043?pt=129521315&amp;ct=site-pt-br-end"><img src="/assets/badge/pt-br.svg" alt="Baixar na App Store"></a></p>
@@ -164,12 +151,14 @@
 </main>
 
 <footer>
-  <div class="col">
+  <div class="col rise">
     <nav class="links"><a href="/privacy.html">Política de Privacidade</a><a href="/pt-br/support/">Suporte</a></nav>
     <nav class="langs" aria-label="Language"><a href="/" lang="en" hreflang="en" data-lang="en">English</a><a href="/de/" lang="de" hreflang="de" data-lang="de">Deutsch</a><a href="/es/" lang="es" hreflang="es" data-lang="es">Español (España)</a><a href="/es-419/" lang="es-419" hreflang="es-419" data-lang="es-419">Español (Latinoamérica)</a><a href="/fr/" lang="fr" hreflang="fr" data-lang="fr">Français</a><a href="/it/" lang="it" hreflang="it" data-lang="it">Italiano</a><a href="/ja/" lang="ja" hreflang="ja" data-lang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko" data-lang="ko">한국어</a><a href="/pl/" lang="pl" hreflang="pl" data-lang="pl">Polski</a><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR" data-lang="pt-br" aria-current="page">Português (Brasil)</a><a href="/ru/" lang="ru" hreflang="ru" data-lang="ru">Русский</a><a href="/tr/" lang="tr" hreflang="tr" data-lang="tr">Türkçe</a><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-hans">简体中文</a><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-hant">繁體中文</a></nav>
     <p>Este site não usa cookies nem rastreadores.</p>
+    <p class="credits">♪ <a href="https://commons.wikimedia.org/wiki/File:Joseph_Sardin_-_Ronflements.oga">Joseph Sardin</a>, CC0 · <a href="https://commons.wikimedia.org/wiki/File:Snoring_under_severe_sleep_apnoea_-_1741-7015-9-17.oga">Ziegler et al., BMC Medicine 2011</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, mono</p>
   </div>
 </footer>
-<script src="/assets/tape.js?e37f597c"></script>
+<script src="/assets/scenes.js?93284234"></script>
+<script src="/assets/tape.js?93284234"></script>
 </body>
 </html>

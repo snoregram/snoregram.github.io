@@ -44,7 +44,7 @@ def render(template, words):
 
 def main():
     english = json.loads((ROOT / "src/l10n/en.json").read_text(encoding="utf-8"))
-    version = hashlib.sha1(b"".join((ROOT / "assets" / n).read_bytes() for n in ("site.css", "tape.js", "lang.js", "contact.js"))).hexdigest()[:8]
+    version = hashlib.sha1(b"".join((ROOT / "assets" / n).read_bytes() for n in ("site.css", "tape.js", "scenes.js", "lang.js", "contact.js"))).hexdigest()[:8]
     pages = {"": (ROOT / "src/page.html").read_text(encoding="utf-8"), "support/": (ROOT / "src/support.html").read_text(encoding="utf-8")}
     urls = []
     for code, lang, og, badge, _ in LANGS:
